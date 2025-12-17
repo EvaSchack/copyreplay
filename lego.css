@@ -1,0 +1,45 @@
+body {
+  background-color: #f2f2ed;
+}
+
+h1 {
+  font-family: "Sour Gummy", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: SemiBold 600;
+  font-variation-settings: "wdth" 100;
+  font-size: 70px;
+  color: #632e16;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.grid_1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  margin: 50px;
+
+  justify-items: center;
+  align-items: center;
+}
+
+img {
+  width: 28rem;
+  height: auto;
+  border-radius: 10px;
+}
+
+@media (max-width: 800px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  .grid_1-1-1 {
+    grid-template-columns: 1fr;
+  }
+
+  img {
+    width: 22rem;
+  }
+}
